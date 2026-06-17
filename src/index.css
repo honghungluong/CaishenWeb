@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Luxury custom scrollbars and focus highlights */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-emerald-900 / 0.2);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-emerald-900 / 0.4);
+}
+
+/* Shimmer gold and jade text gradients */
+.text-jade-gradient {
+  background: linear-gradient(135deg, var(--color-emerald-400), var(--color-emerald-600), var(--color-teal-700));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f59e0b, #d97706, #b45309);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #f59e0b, #d97706, #b45309);
+}
+
+.bg-emerald-shimmer {
+  background: radial-gradient(circle at top left, var(--color-emerald-950) 0%, var(--color-emerald-900) 40%, var(--color-emerald-950) 100%);
+}
+
+.border-gold-glow {
+  border-color: #f59e0b / 0.3;
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.08);
+}

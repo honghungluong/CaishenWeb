@@ -1,0 +1,6 @@
+{
+  "name": "Quản lý Kho hàng Phỉ Thúy",
+  "description": "Hệ thống quản lý kho hàng ngọc cẩm thạch hoàn chỉnh kết nối trực tiếp đến Google Sheets qua Google OAuth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
